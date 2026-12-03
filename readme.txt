@@ -1,5 +1,5 @@
 ==========================================================
- DELTA FORCE 1 (1998) HD  --  v1.00.04.03
+ DELTA FORCE 1 (1998) HD  --  v1.00.04.05
  based on Delta Force v1.00.03.03P (NovaLogic, 1998)
 ==========================================================
 
@@ -189,6 +189,10 @@ Settings marked [cfg] are saved in dfhd.cfg.
 showfps                toggle the FPS overlay (Shift + ;)
 scalemode              cycle the display scale mode
                        (Shift + V)                  [cfg]
+scopescale [n]         mouse speed in a weapon scope,
+                       1..255: 128 = as fast on screen
+                       as normal aiming, 255 = twice
+                       that.                        [cfg]
 
 mp_tickrate [n]        send interval in game ticks
                        (~62/n Hz): 1 = fastest, 6 = LAN,
